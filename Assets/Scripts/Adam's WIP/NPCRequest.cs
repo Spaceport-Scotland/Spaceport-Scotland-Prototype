@@ -8,10 +8,8 @@ public class NPCRequest : MonoBehaviour
 
     public string WantedTour {  get; private set; }  //for anyone not well versed, this just makes it so that it can be read by other scripts but can only be edited here, expect changes
 
-    private void Start() => StartRequest();  //Temp here for call
+    private void Start() => StartRequest();
     
-       
-   
 
     private void Awake()
     {
