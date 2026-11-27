@@ -9,9 +9,20 @@ public class Customer : MonoBehaviour
         Served,
         Leaving
     }
+    public enum RequestType //what this customer is asking for
+    {
+        Item,
+        Tour
+    }
     //variables
     [Header("State")]
     public CustomerState currentState;
+
+    [Header("Request Type")]
+    public RequestType requestType;
+
+    [Range(0f, 1f)]
+    [SerializeField] private float tourChance = 0.5f; //0 = always item, 1 = always tour
 
     [Header("Movement")]
     public float moveSpeed = 2f;
@@ -23,12 +34,21 @@ public class Customer : MonoBehaviour
 
     public Item itemRequested;
 
+    [Header("Tour Requests")] //merged in from NPCRequest
+    [SerializeField] private string[] tours = { "PlaceHolder1", "Placeholder2", "Placeholder3" };
+
+    //for anyone not well versed, this just makes it so that it can be read by other scripts but can only be edited here
+    public string WantedTour { get; private set; }
+
+    private TourPopup popup;
+
     [Header("Dialogue")]//will be changed soon to dialogue manager
     public string negativeReaction = "NO! ";
     public string greeting = "Hello! ";
     public string request = "I would like something that's ";
     public string correctReaction = "Thank you!";
     public string wrongReaction = "That isn't what I requested.";
+    public string tourRequest = "I would like to go on the ";
 
     [HideInInspector]
     public CustomerSpawner spawner;
@@ -36,9 +56,24 @@ public class Customer : MonoBehaviour
     [HideInInspector]
     public UIManager uiManager;
 
+    private void Awake()
+    {
+        popup = FindObjectOfType<TourPopup>();
+    }
+
     private void Start()
     {
-        GenerateRequest();
+        ChooseRequestType();
+    }
+
+    private void ChooseRequestType()//randomly decides if this customer wants an item or a tour
+    {
+        requestType = Random.value < tourChance ? RequestType.Tour : RequestType.Item;
+
+        if (requestType == RequestType.Tour)
+            StartTourRequest();
+        else
+            GenerateRequest();
     }
 
     private void Update()
@@ -63,6 +98,47 @@ public class Customer : MonoBehaviour
 
 
         Debug.Log("Requested: " + itemRequested.ItemName);
+    }
+
+    public void StartTourRequest()//picks a random tour and tells the popup this customer is the one asking
+    {
+
+        if (tours.Length == 0)
+        {
+            Debug.LogError("No tours assigned!");
+            return;
+        }
+
+        WantedTour = tours[Random.Range(0, tours.Length)];
+        Debug.Log("Customer wants tour: " + WantedTour);
+
+        if (uiManager != null)
+        {
+            uiManager.UpdateRequest(greeting + tourRequest + WantedTour);
+        }
+
+        if (popup != null)
+        {
+            popup.SetNPC(this);
+        }
+        else
+        {
+            Debug.LogWarning("No TourPopup found in scene.");
+        }
+    }
+
+    public bool CheckAnswer(string chosen)//called by the popup with the tour the player picked
+    {
+        Debug.Log("Chosen: [" + chosen + "] Wanted: [" + WantedTour + "]");
+        bool correct = chosen == WantedTour;
+        Debug.Log(correct ? "Correct!" : "Wrong Answer");
+
+        if (correct)
+            ReactToCorrectItem();
+        else
+            ReactToIncorrectItem();
+
+        return correct;
     }
 
     public void RepeatRequest()
@@ -91,9 +167,9 @@ public class Customer : MonoBehaviour
         if (targetPoint == null)
             return;
 
-        transform.position = Vector3.MoveTowards( transform.position,targetPoint.position,moveSpeed * Time.deltaTime);
+        transform.position = Vector3.MoveTowards(transform.position, targetPoint.position, moveSpeed * Time.deltaTime);
 
-        if (Vector3.Distance(transform.position,targetPoint.position) < 0.1f)
+        if (Vector3.Distance(transform.position, targetPoint.position) < 0.1f)
         {
             ReachedDestinations();//refs
         }

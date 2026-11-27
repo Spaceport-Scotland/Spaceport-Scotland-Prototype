@@ -20,7 +20,7 @@ public class NPCRequest : MonoBehaviour
     {
         WantedTour = tours[Random.Range(0, tours.Length)];
         Debug.Log("NPC wants: " + WantedTour);
-        popup.SetNPC(this);
+        popup.SetCustomer(this);
     }
 
     public bool CheckAnswer(string chosen)

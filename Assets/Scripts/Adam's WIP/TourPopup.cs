@@ -5,9 +5,9 @@ public class TourPopup : MonoBehaviour
     
     [SerializeField] private GameObject popupPanel;
     
-    private NPCRequest Currentnpc;
+    private Customer Currentnpc;
 
-    public void SetNPC(NPCRequest npc) => Currentnpc = npc;
+    public void SetNPC(Customer npc) => Currentnpc = npc;
 
     public void Open()  //this makes it so you cant open the tours when no npc at counter
     {

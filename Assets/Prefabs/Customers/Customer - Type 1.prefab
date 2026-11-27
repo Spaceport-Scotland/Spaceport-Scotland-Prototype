@@ -11,7 +11,6 @@ GameObject:
   - component: {fileID: 8644308966784436582}
   - component: {fileID: 7621114368406994935}
   - component: {fileID: 6691574702733049874}
-  - component: {fileID: 1501826291941467994}
   - component: {fileID: 4891396606398466900}
   m_Layer: 0
   m_Name: Customer - Type 1
@@ -84,22 +83,6 @@ MonoBehaviour:
   wrongReaction: This isnt what I asked for
   spawner: {fileID: 0}
   uiManager: {fileID: 0}
---- !u!114 &1501826291941467994
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 798635922842441915}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d6f18aec7f9fcc540977a3dc3ae9dfb6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NPCRequest
-  tours:
-  - PlaceHolder1
-  - Placeholder2
-  - Placeholder3
 --- !u!212 &4891396606398466900
 SpriteRenderer:
   serializedVersion: 2
