@@ -59,6 +59,16 @@ public class Menus : MonoBehaviour
 
 
     }
+    public void Closegame()
+
+    {
+        Debug.Log("Game is now closed");
+        Application.Quit();
+        
+
+
+
+    }
 
 }
 
