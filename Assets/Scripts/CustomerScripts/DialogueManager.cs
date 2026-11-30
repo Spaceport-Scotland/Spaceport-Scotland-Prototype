@@ -10,6 +10,9 @@ public class DialogueManager : MonoBehaviour
     public TextMeshProUGUI requestText;
     public TextMeshProUGUI alienRequestText;
 
+    public string[] lines;
+    private int index;
+
     [Header("TextTyping")] //controls speed of text typing out
     public float textSpeed = 0.02f;
 
@@ -46,6 +49,12 @@ public class DialogueManager : MonoBehaviour
     public void ClearRequest()
     {
         requestText.text = "";
-    }
+    }//end of clear
+
+    public void NextLine()
+    {
+
+    }//end of nextline
+
 
 }//end of class

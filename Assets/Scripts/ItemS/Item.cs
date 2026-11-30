@@ -21,6 +21,9 @@ public class Item : MonoBehaviour
     public bool isPointy;
     public bool isCute;
     public bool isWet;
+    public bool isLiquid;
+    public bool isFluffy;
+    
 
 
     // Item info: name, description, then comma-separated attributes
@@ -95,12 +98,22 @@ public class Item : MonoBehaviour
         {
             itemInfo += "Wet" + "\n";
         }
+        if (isLiquid)
+        {
+            itemInfo += "Liquid" + "\n";
+        }
+        if (isFluffy)
+        {
+            itemInfo += "Fluffy" + "\n";
+        }
 
         // Remove trailing newline if present
         if (itemInfo.EndsWith("\n"))
         {
             itemInfo = itemInfo.Substring(0, itemInfo.Length - 1);
         }
+       
+
 
         return itemInfo;
     }
