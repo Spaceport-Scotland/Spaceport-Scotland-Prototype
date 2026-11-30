@@ -126,7 +126,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Item
   ItemID: 3
   ItemName: Crystal
-  ItemDescription: Found in shiny mines
+  ItemDescription: found in shiny mines
   ItemAttributes: 
   isTasty: 0
   isHard: 0
@@ -139,6 +139,8 @@ MonoBehaviour:
   isPointy: 1
   isCute: 0
   isWet: 0
+  isLiquid: 0
+  isFluffy: 0
 --- !u!114 &3710886615294592483
 MonoBehaviour:
   m_ObjectHideFlags: 0

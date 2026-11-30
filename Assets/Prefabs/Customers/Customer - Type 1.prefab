@@ -70,19 +70,26 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Customer
   currentState: 0
+  requestType: 0
+  tourChance: 0.5
   moveSpeed: 4
   possibleRequests:
-  - {fileID: 8776624589690668439, guid: 143459233ad0bd54aaa90f9e12bcc96f, type: 3}
-  - {fileID: 30711999062649419, guid: 11eb4f90fcdedc34288b81bd7ef3d00f, type: 3}
+  - {fileID: 2954560048322761718, guid: 4020dca994f281542bec0831bd4b3ce3, type: 3}
+  - {fileID: 4333177818052929791, guid: b297dcec24d771a45a898cdc61928646, type: 3}
   - {fileID: 8745376113794272085, guid: ecfcc01c79fdab0498bdf55b970f1140, type: 3}
   itemRequested: {fileID: 0}
+  tours:
+  - PlaceHolder1
+  - Placeholder2
+  - Placeholder3
   negativeReaction: 'NO! '
   greeting: 'Hello! '
   request: 'I would like something that''s  '
   correctReaction: Thanks
   wrongReaction: This isnt what I asked for
+  tourRequest: 'I would like to go on the '
   spawner: {fileID: 0}
-  uiManager: {fileID: 0}
+  dialogueManager: {fileID: 0}
 --- !u!212 &4891396606398466900
 SpriteRenderer:
   serializedVersion: 2

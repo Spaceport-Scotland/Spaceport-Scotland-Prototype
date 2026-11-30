@@ -1,0 +1,174 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &6193926552593849471
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 8c456affca87d114eacd4e3abe493182, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8c456affca87d114eacd4e3abe493182, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8c456affca87d114eacd4e3abe493182, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8c456affca87d114eacd4e3abe493182, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 104.45
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8c456affca87d114eacd4e3abe493182, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.49
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8c456affca87d114eacd4e3abe493182, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 22.974
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8c456affca87d114eacd4e3abe493182, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8c456affca87d114eacd4e3abe493182, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8c456affca87d114eacd4e3abe493182, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8c456affca87d114eacd4e3abe493182, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8c456affca87d114eacd4e3abe493182, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8c456affca87d114eacd4e3abe493182, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 8c456affca87d114eacd4e3abe493182, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 8c456affca87d114eacd4e3abe493182, type: 3}
+      propertyPath: m_Name
+      value: item_aliendrink_still
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 8c456affca87d114eacd4e3abe493182, type: 3}
+      propertyPath: m_TagString
+      value: Item
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 8c456affca87d114eacd4e3abe493182, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5372542371727091005}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 8c456affca87d114eacd4e3abe493182, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1984815923587032263}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 8c456affca87d114eacd4e3abe493182, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3970617009292050994}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 8c456affca87d114eacd4e3abe493182, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4138167521988769049}
+  m_SourcePrefab: {fileID: 100100000, guid: 8c456affca87d114eacd4e3abe493182, type: 3}
+--- !u!1 &6427857882485252398 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 8c456affca87d114eacd4e3abe493182, type: 3}
+  m_PrefabInstance: {fileID: 6193926552593849471}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &5372542371727091005
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6427857882485252398}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -6255758383910251551, guid: 8c456affca87d114eacd4e3abe493182, type: 3}
+--- !u!114 &1984815923587032263
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6427857882485252398}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22d89fd163f4e5d4db57e0d3f3adab94, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Item
+  ItemID: 7
+  ItemName: Still Drink
+  ItemDescription: flat liquid
+  ItemAttributes: 
+  isTasty: 0
+  isHard: 0
+  isSoft: 0
+  isShiny: 0
+  isCold: 1
+  isWarm: 0
+  isRound: 0
+  isCubic: 0
+  isPointy: 0
+  isCute: 0
+  isWet: 0
+  isLiquid: 1
+  isFluffy: 0
+--- !u!114 &3970617009292050994
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6427857882485252398}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e35fbbe7d0fe3774aba9e2e6d85bbf72, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ItemHoverInfo
+  itemInfoPanel: {fileID: 0}
+  itemInfoText: {fileID: 0}
+  offset: {x: 10, y: -10}
+--- !u!114 &4138167521988769049
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6427857882485252398}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e203e02130976a459273a09796289c3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InteractionWithPhysics
+  dragging: 0
+  inspectionDistance: 0
+  moveSpeed: 3
+  rotationSpeed: 100

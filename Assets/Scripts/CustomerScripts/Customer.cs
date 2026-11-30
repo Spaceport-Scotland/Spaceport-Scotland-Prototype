@@ -112,9 +112,9 @@ public class Customer : MonoBehaviour
         WantedTour = tours[Random.Range(0, tours.Length)];
         Debug.Log("Customer wants tour: " + WantedTour);
 
-        if (uiManager != null)
+        if (dialogueManager != null)
         {
-            uiManager.UpdateRequest(greeting + tourRequest + WantedTour);
+            dialogueManager.UpdateRequest(greeting + tourRequest + WantedTour);
         }
 
         if (popup != null)
