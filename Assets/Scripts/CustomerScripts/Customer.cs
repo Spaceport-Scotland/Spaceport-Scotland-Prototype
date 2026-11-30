@@ -54,7 +54,7 @@ public class Customer : MonoBehaviour
     public CustomerSpawner spawner;
 
     [HideInInspector]
-    public UIManager uiManager;
+    public DialogueManager dialogueManager;
 
     private void Awake()
     {
@@ -91,9 +91,9 @@ public class Customer : MonoBehaviour
 
         itemRequested = possibleRequests[Random.Range(0, possibleRequests.Length)];
 
-        if (uiManager != null)
+        if (dialogueManager != null)
         {
-            uiManager.UpdateRequest(greeting + request + itemRequested.ItemDescription);
+            dialogueManager.UpdateRequest(greeting + request + itemRequested.ItemDescription);
         }
 
 
@@ -149,9 +149,9 @@ public class Customer : MonoBehaviour
             return;
         }
 
-        if (uiManager != null)
+        if (dialogueManager != null)
         {
-            uiManager.UpdateRequest(request + itemRequested.ItemDescription);
+            dialogueManager.UpdateRequest(request + itemRequested.ItemDescription);
         }
 
         Debug.Log("Requested again: " + itemRequested.ItemName);
@@ -194,9 +194,9 @@ public class Customer : MonoBehaviour
 
     public void ReactToCorrectItem()
     {
-        if (uiManager != null)
+        if (dialogueManager != null)
         {
-            uiManager.UpdateRequest(correctReaction);
+            dialogueManager.UpdateRequest(correctReaction);
         }
 
         Debug.Log(correctReaction);
@@ -205,9 +205,9 @@ public class Customer : MonoBehaviour
 
     public void ReactToIncorrectItem()
     {
-        if (uiManager != null)
+        if (dialogueManager != null)
         {
-            uiManager.UpdateRequest(negativeReaction + wrongReaction);
+            dialogueManager.UpdateRequest(negativeReaction + wrongReaction);
         }
 
         Debug.Log(negativeReaction + wrongReaction);

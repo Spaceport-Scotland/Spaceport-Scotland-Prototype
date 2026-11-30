@@ -10,7 +10,7 @@ public class CustomerSpawner : MonoBehaviour
     public Transform servePoint;
     public Transform despawnPoint;
 
-    public UIManager uiManager;
+    public DialogueManager dialogueManager;
 
     private Customer currentCustomer;
 
@@ -28,7 +28,7 @@ public class CustomerSpawner : MonoBehaviour
         currentCustomer = customerObject.GetComponent<Customer>();
 
         currentCustomer.spawner = this;
-        currentCustomer.uiManager = uiManager;
+        currentCustomer.dialogueManager = dialogueManager;
 
         currentCustomer.currentState =Customer.CustomerState.Entering;
 
@@ -60,7 +60,7 @@ public class CustomerSpawner : MonoBehaviour
             currentCustomer = null;
         }
 
-        uiManager.ClearRequest();
+        dialogueManager.ClearRequest();
 
         SpawnCustomer();
     }
