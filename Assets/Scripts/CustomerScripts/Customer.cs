@@ -135,6 +135,10 @@ public class Customer : MonoBehaviour
 
         if (correct)
             ReactToCorrectItem();
+        if (spawner != null)
+            {
+            spawner.CustomerDespawn();
+        }
         else
             ReactToIncorrectItem();
 
